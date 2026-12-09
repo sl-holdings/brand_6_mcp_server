@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.quadratik-ai/quadratik",
+  "name": "io.github.sl-holdings/quadratik",
   "title": "Quadratik",
   "description": "Search and manage 220M+ B2B contacts. Filter by title, industry, location, and more.",
   "version": "1.0.0",
   "websiteUrl": "https://quadratik.com",
   "repository": {
-    "url": "https://github.com/quadratik-ai/quadratik",
+    "url": "https://github.com/sl-holdings/brand_6_mcp_server",
     "source": "github"
   },
   "remotes": [
